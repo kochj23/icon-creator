@@ -27,6 +27,17 @@ Written by Jordan Koch.
 
 ---
 
+<!-- watch-it-play:start -->
+## See it in action
+
+A narrated tour of Icon Creator (Nova's AI voice; all data on screen is synthetic sample data).
+
+**[Icon Creator: one image in, every Apple app icon out](https://www.youtube.com/watch?v=j-WSW2tYv8c)**
+
+<a href="https://www.youtube.com/watch?v=j-WSW2tYv8c"><img src="https://img.youtube.com/vi/j-WSW2tYv8c/hqdefault.jpg" width="640" alt="Icon Creator: one image in, every Apple app icon out"></a>
+
+<!-- watch-it-play:end -->
+
 ## Contents
 
 - [Architecture](#architecture)
